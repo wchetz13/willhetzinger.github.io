@@ -16,38 +16,29 @@ Each project is self-contained with full documentation, reproducible code, and v
 
 ## Projects
 
-### Monte Carlo Simulation for Pricing Under Uncertainty
-Monte Carlo option pricing engine with antithetic variates, control variates, Black–Scholes validation, standard error reporting, and convergence analysis.
+### [quant-lab](https://github.com/wchetz13/quant-lab): one self-contained project per folder
+
+Heston stochastic volatility (Fourier pricing, QE Monte Carlo, calibration), SVI smiles, Dupire local volatility, SABR, American options (Longstaff–Schwartz), binomial/trinomial trees, yield-curve bootstrapping with Nelson–Siegel–Svensson, VaR/ES backtesting, GARCH forecasting, portfolio optimization, and purged cross-validation. Each project has a README with the math, a test suite checked against analytic limits or independent methods, and CI.
 
 ---
 
-### Options Payoff & Greeks Modeling 
-
-Analytical and numerical Greeks, payoff diagrams, and sensitivity visualizations for European options.
-
----
-
-### Time Series Forecasting of Margin & Returns 
-
-ARIMA/Prophet/ML models applied to financial return forecasting with backtesting and error analysis.
+### [Monte Carlo Simulation for Pricing Under Uncertainty](https://github.com/wchetz13/monte-carlo-options-pricing)
+Monte Carlo option pricing with antithetic and control variates, Black–Scholes validation, standard error reporting, convergence analysis, and pathwise, likelihood-ratio and bump-and-revalue Greeks.
 
 ---
 
-### Risk Clustering & Anomaly Detection *(coming next)*
-
-Unsupervised learning applied to risk segmentation and anomaly detection in financial data.
-
----
-
-### Pricing Optimization Under Constraints *(coming next)*
-
-Optimization techniques applied to pricing strategy under business and risk constraints.
+### [Options Payoff & Greeks Modeling](https://github.com/wchetz13/options-payoff-greeks)
+Black–Scholes Greeks and Greeks surfaces, multi-leg strategies, payoff diagrams, and a safeguarded Newton implied volatility solver.
 
 ---
 
-### Production Risk Dashboard & Data Pipeline *(coming next)*
+### [Time Series Forecasting of Margin & Returns](https://github.com/wchetz13/margin-returns-forecasting)
+ARIMA/Prophet/GARCH forecasting of returns with walk-forward validation, baselines and Diebold–Mariano tests.
 
-End-to-end data ingestion, transformation, and risk reporting pipeline with visualization.
+---
+
+### Engineering
+[order-matching-engine](https://github.com/wchetz13/order-matching-engine) (TypeScript limit order book) and [derivatives-pricing-engine](https://github.com/wchetz13/derivatives-pricing-engine) (typed Python pricing engine with CLI, FastAPI service and CI).
 
 ---
 
